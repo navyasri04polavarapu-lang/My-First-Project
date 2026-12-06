@@ -1,2 +1,2 @@
-# My-First-Project
+# My-First-repository
 My first project on GitHub
